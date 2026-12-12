@@ -1,0 +1,128 @@
+{% extends 'twp_layout.tmpl' %}
+
+{% macro contact(title, official) -%}
+[b]{{ title }}:[/b]
+{{ official.name | nation }}
+{% if official.discord %}[img]https://i.ibb.co/GfdqHTzb/msvfQXX.png[/img]{{ official.discord }}{% endif  %}
+{%- endmacro %}
+
+{% block navimgs %}[url=https://www.nationstates.net/page=dispatch/id=1256893][img]https://i.ibb.co/GfqBghcS/xPhrUZH.png[/img][/url][url=https://www.nationstates.net/page=dispatch/id=1256894][img]https://i.ibb.co/1fM37dkp/T5MaAvY.png[/img][/url][url=https://www.nationstates.net/page=dispatch/id=1256898][img]https://i.ibb.co/RTbhmwkJ/SDJlM1N.png[/img][/url][url=https://www.nationstates.net/page=dispatch/id=1256899][img]https://i.ibb.co/NnyKwD51/30yTEDm.png[/img][/url]{% endblock %}
+{% block title %}Hello and welcome to The West Pacific!{% endblock %}
+
+{% block body %}
+[sidebar][center][b][size=150]NAVIGATION[/size][/b][/center][hr][size=115]1 [url=#ns]What is NationStates?[/url]
+2 [url=#wa]Regions and the World Assembly[/url]
+3 [url=#twp]All about The West Pacific![/url]
+4 [url=#involve]Getting involved![/url]
+5 [url=#involve]Would you like to know more?[/url]
+[/size][/sidebar]
+
+[sidebar][center][b][size=125]Quick Contacts[/size][/b][/center][hr]
+
+{{ contact("Delegate", twp.delegate) }}
+
+{{ contact("World Assembly Recruitment", twp.min_war) }}
+
+{{ contact("TWPAF", twp.twpaf_cap) }}
+
+{{ contact("Foreign Affairs", twp.min_fa) }}
+
+{{ contact("Cultural Trust", twp.head_culture) }}
+
+{{ contact("Regional Guides", twp.head_guide) }}
+[/sidebar]
+
+
+[size=120][i]Congratulations! Your nation has made its way to NationStates' premier meritocracy! In this guide you'll find all you need to navigate this game and get involved in our community here in the West Pacific.[/i][/size]
+
+[size=120][b]TWP Quick Links: [region]The West Pacific[/region]  [url={{ twp.links.discord }}]Join the Discord Server![/url]  [url={{ twp.links.forum }}]Regional Forums[/url]  [url=https://www.nationstates.net/page=dispatch/id=1256893]Master Dispatch[/url][/b][/size]
+
+[anchor=ns][/anchor][hr][size=150][b]What is NationStates?[/b][/size][hr]
+
+NationStates (NS) is a nation simulation game where we, the players, run nations and band together in regions to have a good time. 
+
+First and foremost, there is your individual nation. This is what you see with when you login to NS. You have the authority to govern it as you see fit by answering issues, which change your laws, statistics, and rankings. These can be found using the different symbol tabs on your nation page. 
+
+You can also join the World Assembly, get to know the people of TWP, apply for regional citizenship, and join the regional government, which you'll read about in the next few sections.
+
+[b][size=85][url=#top]Back to Top[/url][/size][/b]
+
+[anchor=wa][/anchor][hr][size=150][b]Regions and the World Assembly[/b][/size][hr]
+
+Every nation is a part of a region, and like you, they start out in one of the five Pacific regions or one of many Frontiers. Most regions have their own systems of government that have been created by the players who live there. Each region is headed by a Delegate, the nation with the most World Assembly endorsements.
+
+The [b][url=https://www.nationstates.net/page=un]World Assembly (WA)[/url][/b] is similar to the United Nations in the real world. In this body, resolutions and laws are passed that all WA member nations must abide by. Please join the World Assembly to help secure your new home and raise its influence on the world stage!
+
+Once you have joined the WA, you may vote on proposals in the General Assembly (GA) and Security Council (SC), and endorse other TWP nations. [i]Please note that you are only allowed to have one nation in WA.[/i] 
+
+As mentioned earlier, the nation with the most endorsements in a region is the Delegate, gaining executive power in the region. [b]For those reasons, it's extremely important to join the WA and endorse our Delegate {{ twp.delegate.name | nation }} & [url=https://www.nationstates.net/page=dispatch/id=1262519]the Guardians[/url][/b]. 
+
+In order to endorse a nation after you join the WA, [b]find their page and then scroll to the bottom, where there will be a button to endorse[/b]. 
+
+If you have any further questions about NationStates you can send a telegram to our current WAR Minister, [b]{{ twp.min_war.name | nation  }}[/b]. They’re a great person and will kindly help with and questions or concerns you may have!
+
+[b][size=85][url=#top]Back to Top[/url][/size][/b]
+
+[anchor=twp][/anchor][hr][size=150][b]All about The West Pacific![/b][/size][hr]
+
+Here in The West Pacific, we use a meritocratic system of government with the Delegate at its head. The more active you are in the region and the more capable you show yourself to be, the more opportunities you will get for responsibility and advancement. 
+
+Because of this, we are one of the most continuously innovative regions in the game. The regional government is made up of the Delegate, the Guardians, Ministers, Deputy Ministers, and staff. All positions are appointed by the Delegate based on merit except for the Keeper of the Hall, Guardian of the Hall, and Sergeant-at-Arms, who are elected by the region's Citizens.
+
+[b]Citizenship is open to all resident WA nations of TWP and non-resident WA nations who contribute to the region's governance.[/b] Citizenship here is an expression of commitment to the West—it shows that you have chosen TWP as your community, and that TWP has chosen you.
+
+There are two forms of TWP Citizenship:
+[list]
+[*]Static Citizenship requires simply maintaining a WA nation in TWP that is endorsing the Delegate.
+[*]Service Citizenship requires keeping engaged in a TWP Ministry, but does not require keeping a WA nation in TWP (you must, however, still keep a resident nation). If you become unengaged in your chosen Ministry, you may lose your Citizenship.[/list]
+
+[b]You can claim your Citizenship in The West Pacific by making an account on our forums and [url={{ twp.links.citapp }}]submitting a Claim of Citizenship[/url].[/b] 
+
+Your application will be processed as soon as possible. While you wait, it's a good idea to talk on the [url=https://www.nationstates.net/page=display_region_rmb/region=the_west_pacific]Regional Message Board[/url] and get to know our [url={{ twp.links.discord }}]Discord community[/url]. 
+
+[b]To move from Static to Service Citizenship, join a Ministry by submitting a TWP General Government Job Application![/b]
+
+[b][size=85][url=#top]Back to Top[/url][/size][/b]
+
+[anchor=involve][/anchor][hr][size=150][b]Getting involved![/b][/size][hr]
+
+[b]The Ministry of Foreign Affairs (FA)[/b] is all about developing relations with other regions, especially allied regions, and spreading our culture abroad! 
+
+[list][*]To join, submit an application via the [url={{ twp.links.ministry_app }}]General Government Job Application[/url]![/list]
+
+[b]The West Pacific Armed Forces (TWPAF)[/b] is a sovereign military that offers raider and defender operations by using endorsements to take over or defend other regions!
+
+[list][*][url={{ twp.links.milapp }}]Submit an application[/url] in the forum thread, [url=https://discord.gg/JmtMpVcVDC]join the TWPAF Discord Server[/url] and be ready for training once accepted![/list]
+
+[b]The Office of Recruitment[/b] recruits new nations to move to the West Pacific!
+
+[list][*]To join, submit an application via the [url={{ twp.links.ministry_app }}]General Government Job Application[/url]![/list]
+
+[b]The Ministry of World Assembly and Recruitment (WAR)[/b] has the goal of strengthening The West Pacific in the World Assembly and encouraging regional involvement in the WA!
+
+[list][*]To join, submit an application via the [url={{ twp.links.ministry_app }}]General Government Job Application[/url]![/list]
+
+[b]The Regional Guides[/b] are tasked with welcoming new players and getting them comfortable and involved in the regional community!
+
+[list][*]To join, submit an application via the [url={{ twp.links.ministry_app }}]General Government Job Application[/url]![/list]
+
+[b]The Western Post[/b] is the official newspaper of The West Pacific and reports on a wide range of topics, from serious to lighthearted and everything in between!
+
+[list][*]To join, submit an application via the [url={{ twp.links.ministry_app }}]General Government Job Application[/url]![/list]
+
+[b]The Cultural Trust[/b] is the home of regional culture, composed of several independent cultural communities!
+
+[list][*]Check [b][url=https://www.nationstates.net/page=dispatch/id=1256898#culture]this dispatch[/url][/b] for information on each community: [b]Card Club[/b], [b]News Group[/b], [b]The West on the Waves[/b], [b]Roleplay Community[/b], [b]Fine Arts Society[/b], and [b]West Pacific Gaming[/b]![/list]
+
+[size=120][i]For more detailed information on each of our Ministries, please check the [b][url=https://www.nationstates.net/page=dispatch/id=1256898]How to Get Involved in TWP[/url][/b] dispatch.[/i][/size]
+
+[b][size=85][url=#top]Back to Top[/url][/size][/b]
+
+[anchor=more][/anchor][hr][size=150][b]Would you like to know more?[/b][/size][hr]
+
+You can find our regional hub, [b]the forums, [url={{ twp.links.forum }}]here[/url][/b]. 
+
+We also have an [b]active discord server that you can [url={{ twp.links.discord }}]join here[/url][/b]. This is where you can find the contacts mentioned above in the volunteer group list.
+
+[size=120][i]Congratulations, you made it to the end! Enjoy your stay in The West Pacific![/i][/size]
+{% endblock %}

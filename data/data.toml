@@ -1,0 +1,29 @@
+[twp]
+delegate = { name ="Witchcraft and Sorcery", discord = "@logical_stimulus" }
+min_fa = { name ="Varanius", discord = "@tertiaryantagonist" }
+min_war = { name ="Noton Mast", discord = "@quadc" }
+
+twpaf_cap = { name ="United Adaikes", discord = "@unitedadaikes" }
+twpaf_serge = { name = "Nouveauterra" }
+
+keeper = { name = "New Illyricum" }
+archivist = { name = "Democratic Wer", discord = "@obviousgoldfish" }
+post_editor = { name = "Democratic Wer", discord = "@obviousgoldfish" }
+
+head_recruitment = { name = "Aethenstaff" }
+head_guide = { name ="The Three Rivers Nations", discord = "@threeriversnations" }
+head_culture = { name ="Fujai", discord = "@smithy876" }
+
+culture_trust = ["Bran Astor", "Zoran", "Giovanniland"]
+roleplay = ["Fujai", "Nieubasria"]
+cards = ["Giovanniland", "Laudesia"]
+
+guardians = ["The Holy Principality of Saint Mark", "The Gates of Delirium", "Hertfordshire and Jammbo",
+             "Bhang Bhang Duc", "Varanius"]
+
+[twp.links]
+discord = "https://discord.gg/C8PAEvR"
+forum = "https://www.westpacific.org/forums"
+citapp = "https://www.westpacific.org/forums/index.php?/topic/6582-twp-citizenship-application"
+milapp = "https://www.westpacific.org/forums/index.php?/topic/3626-twpaf-application-thread/"
+ministry_app = "https://www.westpacific.org/forums/index.php?/topic/6581-join-a-ministry-twp-general-government-job-application"

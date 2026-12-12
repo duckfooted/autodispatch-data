@@ -1,0 +1,39 @@
+{% extends 'twp_layout.tmpl' %}
+
+{% macro entry(title, official) -%}
+{%- if official %}[tab=20][size=125]{{ title }} - {{ official | nation }}[/size][/tab]
+{%- else %}[tab=20][size=125]{{ title }} - Vacant[/size][/tab]
+{% endif -%}
+{%- endmacro %}
+
+{% block title %}Government Directory of The West Pacific{% endblock %}
+
+{% block body %}
+[b][size=150]Delegate:[/size][/b]
+[tab=20][size=125]{{ twp.delegate.name | nation }}[/size][/tab]
+
+[b][size=150]Cabinet & Office of the Delegate:[/size][/b]
+{{ entry("Captain of the West Pacific Armed Forces (TWPAF)", twp.twpaf_cap.name) }}
+{{ entry("Minister of Foreign Affairs (FA)", twp.min_fa.name) }}
+{{ entry("Minister of World Assembly Recruitment (WAR)", twp.min_war.name) }}
+{{ entry("Minister without Portfolio", "Democratic Wer") }}
+{% for name in twp.culture_trust %}{{ entry("Cultural Trust", name) }}{% endfor %}
+
+[b][size=150]Non-Cabinet - Elected:[/size][/b]
+{{ entry("Keeper of the Hall", twp.keeper.name) }}
+{{ entry("Archivist", twp.archivist.name) }}
+{{ entry("Sergeant-at-Arms", twp.twpaf_serge.name) }}
+
+[b][size=150]Deputy Ministers:[/size][/b]
+{{ entry("WAR: Director of Recruitment", twp.head_recruitment.name) }}
+{{ entry("WAR: Head Regional Guide", twp.head_guide.name) }}
+
+[b][size=150]Cultural Trust Leaders:[/size][/b]
+{%- for name in twp.cards %}{{ entry("Card Club: Card Czar", name) }}
+{% endfor -%}
+{%- for name in twp.roleplay %}{{ entry("Roleplay Community: Loremaster", name) }}
+{% endfor -%}
+{{ entry("The Western Post: Editor", twp.post_editor.name) }}
+
+[size=80]Last updated 2025/04/21[/size]
+{% endblock %}

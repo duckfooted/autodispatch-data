@@ -1,0 +1,9 @@
+id = 1262519
+title = "Delegate & Guardians of the West Pacific"
+template = "twp_guardians.tmpl"
+category = "meta"
+subcategory = "reference"
+
+nation = "the_west_pacific_master_dispatch"
+
+compare_initial_text = true

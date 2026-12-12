@@ -1,0 +1,9 @@
+id = 1256898
+title = "How to Get Involved in The West Pacific: Ministries and Other Opportunities!"
+template = "twp_getinvolved.tmpl"
+category = "meta"
+subcategory = "reference"
+
+nation = "the_west_pacific_master_dispatch"
+
+compare_initial_text = true

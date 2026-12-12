@@ -1,0 +1,9 @@
+id = 1256894
+title = "New Player's Guide to The West Pacific"
+template = "twp_newplayers.tmpl"
+category = "meta"
+subcategory = "reference"
+
+nation = "the_west_pacific_master_dispatch"
+
+compare_initial_text = true

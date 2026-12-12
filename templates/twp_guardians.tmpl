@@ -1,0 +1,27 @@
+{% extends 'twp_layout.tmpl' %}
+
+{% macro entry(name) -%}
+[tab=20][size=125]{{ name | nation }}[/size][/tab]
+{%- endmacro %}
+
+{% block title %}Delegate & Guardians of the West Pacific{% endblock %}
+
+{% block body %}
+[float=right][box][center][b][size=150]NAVIGATION[/size][/b][/center][hr][size=115][url=https://www.nationstates.net/page=dispatch/id=1256893]Return to [b]TWP HOME[/b][/url][/size]
+
+[/box][/float]
+
+[size=150][b][color=#cc0000]If you are in the WA, it is very important to endorse these nations![/color][/b][/size]
+
+[size=150]Delegate:[/size]
+
+{{ entry(twp.delegate.name) }}
+
+
+[size=150]Guardians:[/size]
+{% for name in twp.guardians %}
+{{ entry(name) }}
+{% endfor %}
+
+[size=125]Please show your support for the region by endorsing the Delegate and the Guardians, being mindful of our [url=https://www.nationstates.net/page=dispatch/id=1262426]endorsement cap[/url].[/size]
+{% endblock %}

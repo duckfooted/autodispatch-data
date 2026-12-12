@@ -1,0 +1,12 @@
+id = 2579165
+title = "DON'T PANIC! A TL;DR guide to the West"
+template = "twp_tldr-guide.tmpl"
+category = "meta"
+subcategory = "reference"
+
+nation = "the_west_pacific_master_dispatch"
+region = "the_west_pacific"
+
+requires = "nations"
+interval = "7h"
+push_mode = "always"

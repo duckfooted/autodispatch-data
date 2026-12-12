@@ -1,0 +1,62 @@
+{% extends 'twp_layout.tmpl' %}
+
+{% block title %}DON'T PANIC![/size]
+[size=150][i]A TL;DR guide to the West[/i]
+{% endblock %}
+
+{% block body %}
+[center][size=150]So you've come to [region]the West Pacific[/region], what's the deal here? Well, here's a few easy steps to get you involved in your new community![/size][/center]
+
+[box][table=plain]
+
+[tr][td][float=right][sidebar]
+[background-block=#FFFFFF][hr][size=200][b][color=#CC0000]How to be a cool resident[/color][/b][/size]
+[hr][/background-block]
+
+[size=115][b]Step 1 -[/b] Visit https://www.nationstates.net/page=tgsettings and change Recruitment to "block all".[/size]
+
+[size=115][b]Step 2 -[/b] Head over to https://www.nationstates.net/page=un and join the World Assembly. Follow the prompts and check your email![/size]
+
+[size=115][b]Step 3 -[/b] Go to {{ twp.delegate.name | nation }}, scroll to the bottom, and click the 'Endorse Witchcraft and Sorcery' button.[/size]
+[/sidebar][/float][/td]
+
+[td][float=left][sidebar]
+[background-block=#FFFFFF][hr][size=200][b][color=#CC0000]How to be a super cool resident[/color][/b][/size]
+[hr][/background-block]
+
+[size=115][b]Step 1 -[/b] Introduce yourself on the [url=https://www.nationstates.net/page=display_region_rmb/region=the_west_pacific]Regional Message Board[/url]![/size]
+
+[size=115][b]Step 2 -[/b] Look over our lengthier [url=https://www.nationstates.net/page=dispatch/id=1256894]New Player's Guide[/url].[/size]
+
+[size=115][b]Step 3 -[/b] Check out [url=https://www.nationstates.net/page=dispatch/id=1256898]What to Do In The West![/url][/size]
+[/sidebar][/float][/td][/tr]
+
+[tr][td][float=right][sidebar]
+[background-block=#FFFFFF][hr][size=200][b][color=#CC0000]How to be an awesome citizen[/color][/b][/size]
+[hr][/background-block]
+
+[size=115][b]Step 1 -[/b] Join us on [url={{twp.links.discord}}]our Discord server[/url] and introduce yourself in #the-lounge![/size]
+
+[size=115][b]Step 2 -[/b] Visit our [url={{ twp.links.forum }}]Regional Forums[/url].[/size]
+
+[size=115][b]Step 3 -[/b] [url={{ twp.links.citapp }}]Claim your Citizenship[/url]![/size]
+[/sidebar][/float][/td]
+
+[td][float=left][sidebar]
+[background-block=#FFFFFF][hr][size=200][b][color=#CC0000]How to be an even awesomer citizen[/color][/b][/size]
+[hr][/background-block]
+
+[size=115][b]Step 1 -[/b] Join a [url=https://www.nationstates.net/page=dispatch/id=1256898]Government Ministry[/url]![/size]
+
+[size=115][b]Step 2 -[/b] Have fun, make friends, and become indispensable to The West.[/size]
+
+[size=115][b]Step 3 -[/b] Climb the meritocratic ladder and become Delegate of The West![/size]
+[/sidebar][/float][/td][/tr]
+[/table][/box]
+
+[center][size=115]We sent you this dispatch because you're a new resident of [region]The West Pacific[/region]. We hope you'll stick around and enjoy yourself![/size]
+
+[box]Here are all the nations this dispatch was recently sent to:
+{{ the_west_pacific.nations.new | nationtable(plain=False, flags=True) }}
+[/box][/center]
+{% endblock %}
