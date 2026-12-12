@@ -17,7 +17,6 @@
 {{ entry("Minister of Foreign Affairs (FA)", twp.min_fa.name) }}
 {{ entry("Minister of World Assembly Recruitment (WAR)", twp.min_war.name) }}
 {{ entry("Minister without Portfolio", "Democratic Wer") }}
-{% for name in twp.culture_trust %}{{ entry("Cultural Trust", name) }}{% endfor %}
 
 [b][size=150]Non-Cabinet - Elected:[/size][/b]
 {{ entry("Keeper of the Hall", twp.keeper.name) }}
@@ -29,6 +28,8 @@
 {{ entry("WAR: Head Regional Guide", twp.head_guide.name) }}
 
 [b][size=150]Cultural Trust Leaders:[/size][/b]
+{% for name in twp.culture_trust %}{{ entry("Cultural Trustee", name) }}
+{% endfor -%}
 {%- for name in twp.cards %}{{ entry("Card Club: Card Czar", name) }}
 {% endfor -%}
 {%- for name in twp.roleplay %}{{ entry("Roleplay Community: Loremaster", name) }}
